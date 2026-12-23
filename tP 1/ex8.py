@@ -1,0 +1,7 @@
+x=int(input("taper la valeur de x:"))
+y=int(input("taper la valeur de y:"))
+print ("la somme entre x et y est:",x+y)
+print("la differene entre xet y est:",x-y)
+print("la multiplication entre x et y:",x*y)
+print("la quotion entre x est y est :",x/y)
+print("le restede division entre  x est y: ",x%y)

@@ -1,0 +1,17 @@
+resultat = ("ECG001", "Patient A", 78, "Normal")
+x1=resultat[0]
+x2=resultat[1]
+x3=resultat[2]
+x4=resultat[3]
+print("x1=resultat[0] :",x1)
+print("x2=resultat[1] :",x2)
+print("x3=resultat[2] :",x3)
+print("x4=resultat[3] :",x4)
+x1,x2=x2,x1
+identifiant=()
+frequence=()
+nouveau_tuple=identifiant+frequence+resultat
+print(" un nouveau tuple contenant l'identifiant, la fréquence et le résultat :",nouveau_tuple)
+date_de_mesure=("2026-11-26",)
+autre_tuple=nouveau_tuple+date_de_mesure
+print(" Concaténer ce nouveau tuple avec un autre tuple contenant la date de mesure :",autre_tuple)
