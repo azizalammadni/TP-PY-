@@ -8,4 +8,4 @@ print("6. le nombre d'éléments du tuple :",len(patient))
 x="Ahmed" in patient
 print(" le nom Ahmed existe dans le tuple :",x)
 patient[2]=30
-print(patient[2])#Errore
+print(patient[2])
